@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://nvjwfwpclwnp"]
+
+[ext_resource type="Texture2D" uid="uid://jmb1fsk0mhgx" path="res://Sprites/Background.png" id="1_ikny2"]
+
+[node name="mapa" type="ParallaxBackground"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+position = Vector2(0, -4)
+motion_scale = Vector2(1, 0.1)
+motion_mirroring = Vector2(640, 0)
+
+[node name="TextureRect" type="TextureRect" parent="ParallaxLayer"]
+custom_minimum_size = Vector2(640, 360)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_ikny2")
