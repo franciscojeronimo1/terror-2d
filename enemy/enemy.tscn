@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://d1t5gk9s4j0q8"]
+
+[ext_resource type="Texture2D" uid="uid://0gwo77m3i7l6" path="res://icon.svg" id="1_icon"]
+[ext_resource type="Script" uid="uid://cpn6y2f8av55p" path="res://enemy/enemy.gd" id="2_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_damage"]
+size = Vector2(18, 16)
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("2_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -8)
+texture = ExtResource("1_icon")
+scale = Vector2(0.2, 0.2)
+modulate = Color(1, 0.35, 0.35, 1)
+
+[node name="DamageArea" type="Area2D" parent="."]
+position = Vector2(0, -8)
+collision_layer = 0
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea"]
+shape = SubResource("RectangleShape2D_damage")
