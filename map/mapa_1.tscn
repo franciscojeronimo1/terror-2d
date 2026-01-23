@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=4 uid="uid://c72vvl47ygjnm"]
+[gd_scene load_steps=8 format=4 uid="uid://c72vvl47ygjnm"]
 
 [ext_resource type="PackedScene" uid="uid://nvjwfwpclwnp" path="res://map/mapa.tscn" id="1_xlk8q"]
 [ext_resource type="Texture2D" uid="uid://dfq7tv7pw6577" path="res://Sprites/Ground Tileset.png" id="2_08rnl"]
 [ext_resource type="PackedScene" uid="uid://c4dm457vj34qi" path="res://player/player.tscn" id="3_08rnl"]
-[ext_resource type="PackedScene" uid="uid://d1t5gk9s4j0q8" path="res://enemy/enemy.tscn" id="4_enemy"]
+[ext_resource type="PackedScene" uid="uid://d1t5glas4j0q8" path="res://enemy/enemy.tscn" id="4_enemy"]
+[ext_resource type="PackedScene" uid="uid://b7n6k7l5qymbl" path="res://dog.tscn" id="5_lnr0t"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aubu4"]
 texture = ExtResource("2_08rnl")
@@ -81,3 +82,6 @@ position = Vector2(109, 314)
 
 [node name="Enemy" parent="." instance=ExtResource("4_enemy")]
 position = Vector2(220, 314)
+
+[node name="dog" parent="." instance=ExtResource("5_lnr0t")]
+position = Vector2(68.00001, 329)

@@ -6,9 +6,6 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oul6g"]
 size = Vector2(9, 16)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_attack"]
-size = Vector2(16, 10)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_rkbax"]
 atlas = ExtResource("1_oul6g")
 region = Rect2(0, 64, 32, 32)
@@ -142,6 +139,9 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_attack"]
+size = Vector2(16, 10)
+
 [node name="player" type="CharacterBody2D"]
 script = ExtResource("1_rkbax")
 
@@ -156,9 +156,9 @@ animation = &"idle"
 
 [node name="AttackArea" type="Area2D" parent="."]
 position = Vector2(14, -10)
-monitoring = false
 collision_layer = 0
 collision_mask = 2
+monitoring = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
 shape = SubResource("RectangleShape2D_attack")
@@ -166,5 +166,5 @@ disabled = true
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(0, -8)
-zoom = Vector2(4, 4)
+zoom = Vector2(3, 3)
 limit_left = 0
